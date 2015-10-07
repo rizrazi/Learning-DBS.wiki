@@ -3,9 +3,9 @@
 Raw facts and Statistics collected for analysis or conclusion is called DATA.
 
 ## Types of Data?
-        Data can be of different types like Raw collection of Students Names of University
-Census Data of any Country 
-Names of International Players in Country
+       
+     Data can be of different types like Raw collection of Students Names of University
+Census Data of any Country. Names of International Players in Country
 
 ## What is Database?
                  
