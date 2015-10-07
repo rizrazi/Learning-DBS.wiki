@@ -1,13 +1,17 @@
 
 ## What is Data?
-            Raw facts and Statistics collected for analysis or conclusion is called DATA.
+           
+                  Raw facts and Statistics collected for analysis or conclusion is called DATA.
+
 ## Types of Data?
-            Data can be of different types like Raw collection of Students Names of University
+            
+              Data can be of different types like Raw collection of Students Names of University
 Census Data of any Country 
 Names of International Players in Country
 
 ## What is Database?
-                 Well formed and Meaning full collection of Data is called Database. It can be collection of
+                 
+                    Well formed and Meaning full collection of Data is called Database. It can be collection of
 table, Schemes, queries , Reports and Others Objects. It can be updated , accessed and managed easily.
 
 What is Database Management System?
