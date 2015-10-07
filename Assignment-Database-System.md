@@ -1,23 +1,33 @@
 ## What is Data?
+***
+
           
-Raw facts and Statistics collected for analysis or conclusion is called DATA.
+Raw facts and Statistics collected for analysis or conclusion is called _DATA_.
 
 ## Types of Data?
+***
+
        
 Data can be of different types like Raw collection of Students Names of University
 Census Data of any Country. Names of International Players in Country
 
 ## What is Database?
+***
+
                  
 Well formed and Meaning full collection of Data is called Database. It can be collection of
 table, Schemes, queries , Reports and Others Objects. It can be updated , accessed and managed easily.
 
 What is Database Management System?
+***
+
          
 The DBMS is Basically Software that control the Database. we can create , manage, handle storage 
 retrieval and upload Data by DBMS in Database.
 
 ## 5 types of Database Management System?
+***
+
 
 1: Microsoft Access
 2: Relational Database Management system of Oracle
@@ -26,7 +36,11 @@ retrieval and upload Data by DBMS in Database.
 5: MySQL
 
 ## Advantage and Disadvantage of Database System?
+***
+
 ### Advantage
+***
+
 Database system has lots of Advantage few of them are follow.
 1:Redundancy Control
   Its mean same Data not Repeat or Duplicate.
@@ -40,6 +54,8 @@ Database system has lots of Advantage few of them are follow.
   If we lost Data in Database we can easily Recover it.
 
 ### Disadvantage
+***
+
 
 1:High cost DBMS:
    When you make Database you Required high Cost for software.
@@ -48,4 +64,4 @@ Database system has lots of Advantage few of them are follow.
 3:Lost of Data:
     In Database Data is centralized so once you lost data its stop the all Database system.
 4:Complex.
-    control of Database is much difficult than file processing system. You must trained to use it.
+    control of Database is much difficult than file processing system. You must trained to use it.``
