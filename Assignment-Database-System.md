@@ -1,10 +1,10 @@
 ## What is Data?
           
-Raw facts and Statistics collected for analysis or conclusion is called DATA.
+          Raw facts and Statistics collected for analysis or conclusion is called DATA.
 
 ## Types of Data?
        
-     Data can be of different types like Raw collection of Students Names of University
+           Data can be of different types like Raw collection of Students Names of University
 Census Data of any Country. Names of International Players in Country
 
 ## What is Database?
@@ -13,7 +13,8 @@ Census Data of any Country. Names of International Players in Country
 table, Schemes, queries , Reports and Others Objects. It can be updated , accessed and managed easily.
 
 What is Database Management System?
-         The DBMS is Basically Software that control the Database. we can create , manage, handle storage 
+         
+             The DBMS is Basically Software that control the Database. we can create , manage, handle storage 
 retrieval and upload Data by DBMS in Database.
 
 ## 5 types of Database Management System?
