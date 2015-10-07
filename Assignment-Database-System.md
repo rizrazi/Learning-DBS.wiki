@@ -6,6 +6,7 @@ Raw facts and Statistics collected for analysis or conclusion is called DATA.
         Data can be of different types like Raw collection of Students Names of University
 Census Data of any Country 
 Names of International Players in Country
+
 ## What is Database?
                  
                     Well formed and Meaning full collection of Data is called Database. It can be collection of
@@ -14,6 +15,7 @@ table, Schemes, queries , Reports and Others Objects. It can be updated , access
 What is Database Management System?
          The DBMS is Basically Software that control the Database. we can create , manage, handle storage 
 retrieval and upload Data by DBMS in Database.
+
 ## 5 types of Database Management System?
 
 1: Microsoft Access
