@@ -14,7 +14,7 @@ table, Schemes, queries , Reports and Others Objects. It can be updated , access
 
 What is Database Management System?
          
-             The DBMS is Basically Software that control the Database. we can create , manage, handle storage 
+The DBMS is Basically Software that control the Database. we can create , manage, handle storage 
 retrieval and upload Data by DBMS in Database.
 
 ## 5 types of Database Management System?
