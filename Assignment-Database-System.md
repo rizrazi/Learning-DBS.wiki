@@ -5,7 +5,7 @@
 Raw facts and Statistics collected for analysis or conclusion is called _DATA_.
 
 ## Types of Data?
-***
+
 
        
 Data can be of different types like Raw collection of Students Names of University
